@@ -80,32 +80,27 @@ An AI-assisted application for analyzing Kubernetes incidents and generating tro
 ---
 
 ## 🛠️ Languages, Frameworks & Tools
-
 ### Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,js,sql](https://skillicons.dev/icons?i=python,java,js,sql)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,js" />
+</p>
 
 ### AI / Machine Learning / GenAI
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=tensorflow,sklearn](https://skillicons.dev/icons?i=tensorflow,sklearn)" />
-\</p>
-
-**Additional:** Generative AI · LLMs · RAG · LangChain · Gemini API · Prompt Engineering · Embeddings · ChromaDB
+**Technologies:** Generative AI · LLMs · RAG · LangChain · Gemini API · Prompt Engineering · Embeddings · ChromaDB · Scikit-learn
 
 ### Backend & Frontend
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=fastapi,flask,spring,react,html,css](https://skillicons.dev/icons?i=fastapi,flask,spring,react,html,css)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,spring,react,html,css" />
+</p>
 
 ### Databases & Cloud / DevOps
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,supabase,docker,kubernetes,gcp,git,github,postman](https://skillicons.dev/icons?i=mongodb,mysql,supabase,docker,kubernetes,gcp,git,github,postman)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase,docker,kubernetes,gcp,git,github,postman" />
+</p>
 
 **Also familiar with:** REST APIs · Pandas · NumPy · Matplotlib · GitHub Actions
 
@@ -113,30 +108,28 @@ An AI-assisted application for analyzing Kubernetes incidents and generating tro
 
 ## 📊 GitHub Activity
 
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=santhiya777&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=santhiya777\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics" />
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=santhiya777&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=santhiya777\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
-\</p>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=santhiya777&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=santhiya777&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-\<p align="center">
-&#x20; \<img width="90%" src="[https://streak-stats.demolab.com?user=santhiya777&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=santhiya777\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" />
-\</p>
+<p align="center">
+  <img width="90%" src="https://streak-stats.demolab.com?user=santhiya777&theme=tokyonight&hide_border=true" />
+</p>
 
-\<h3 align="center">🐍 Contribution Activity\</h3>
+<h3 align="center">🐍 Contribution Activity</h3>
 
-\<p align="center">
-&#x20; \<picture>
-&#x20;   \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/santhiya777/santhiya777/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/santhiya777/santhiya777/output/github-contribution-grid-snake-dark.svg)" />
-&#x20;   \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/santhiya777/santhiya777/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/santhiya777/santhiya777/output/github-contribution-grid-snake.svg)" />
-&#x20;   \<img src="[https://raw.githubusercontent.com/santhiya777/santhiya777/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/santhiya777/santhiya777/output/github-contribution-grid-snake.svg)" alt="GitHub Contribution Snake" width="100%" />
-&#x20; \</picture>
-\</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/santhiya777/santhiya777/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/santhiya777/santhiya777/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/santhiya777/santhiya777/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="100%" />
+  </picture>
+</p>
 
 ---
 
 ## 🧩 Coding & Problem Solving
-
-I regularly practice data structures, algorithms and programming problems to strengthen my problem-solving skills.
 
 - [LeetCode](https://leetcode.com/u/lCcRLUafgL/)
 - [CodeChef](https://www.codechef.com/users/santhiyakaveri)
@@ -147,15 +140,30 @@ I regularly practice data structures, algorithms and programming problems to str
 
 ## 🤝 Let's Connect
 
-I'm interested in connecting with developers, AI engineers, recruiters and teams building meaningful products.
+<p align="left">
+  <a href="https://www.linkedin.com/in/santhiya-p-15a928258/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/santhiya777">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+  <a href="https://santhiya-react-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Explore-purple?style=for-the-badge&logo=vercel" alt="Portfolio" />
+  </a>
+  <a href="mailto:santhiyapponnusamy@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" alt="Email" />
+  </a>
+</p>
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/santhiya-p-15a928258/](https://www.linkedin.com/in/santhiya-p-15a928258/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn" />   \</a>   \<a href="[https://github.com/santhiya777](https://github.com/santhiya777)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a>   \<a href="[https://santhiya-react-portfolio.vercel.app/](https://santhiya-react-portfolio.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-Explore-purple?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Portfolio-Explore-purple?style=for-the-badge\&logo=vercel)" alt="Portfolio" />   \</a>   \<a href="mailto\:santhiyapponnusamy\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail)" alt="Email" />   \</a> \</p>
-
-📧 [**santhiyapponnusamy@gmail.com**](mailto\:santhiyapponnusamy@gmail.com)
+📧 **santhiyapponnusamy@gmail.com**
 
 ---
 
-\<p align="center">
+<p align="center">
+  <i>"Build. Break. Debug. Learn. Improve. Repeat."</i>
+</p>
+
+<p align="center">Thanks for visiting my profile! ⭐</p>
 &#x20; \<i>"Build. Break. Debug. Learn. Improve. Repeat."\</i>
 \</p>
 
