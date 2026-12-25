@@ -167,6 +167,3 @@ An AI-assisted application for analyzing Kubernetes incidents and generating tro
 &#x20; \<i>"Build. Break. Debug. Learn. Improve. Repeat."\</i>
 \</p>
 
-\<p align="center">
-&#x20; Thanks for visiting my profile! ⭐
-\</p>
